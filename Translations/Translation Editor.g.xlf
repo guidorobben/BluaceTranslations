@@ -1,0 +1,1264 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
+  <file datatype="xml" source-language="en-US" target-language="en-US" original="Translation Editor">
+    <body>
+      <group id="body">
+        <trans-unit id="Table 1094810264 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Xliff All Translations</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff All Translation TLS - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1094810264 - Field 2377891091 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the al-object-target field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff All Translation TLS - Field al-object-target - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1094810264 - Field 2377891091 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>al-object-target</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff All Translation TLS - Field al-object-target - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1094810264 - Field 291560382 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Caption DEU field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff All Translation TLS - Field Caption DEU - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1094810264 - Field 291560382 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Caption DEU</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff All Translation TLS - Field Caption DEU - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1094810264 - Field 1111455660 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Caption ENU field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff All Translation TLS - Field Caption ENU - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1094810264 - Field 1111455660 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Caption ENU</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff All Translation TLS - Field Caption ENU - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1094810264 - Field 1056218804 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Caption NLD field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff All Translation TLS - Field Caption NLD - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1094810264 - Field 1056218804 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Caption NLD</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff All Translation TLS - Field Caption NLD - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1094810264 - Field 2853697946 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Editable</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff All Translation TLS - Field Editable - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1094810264 - Field 2358632257 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the HashCode field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff All Translation TLS - Field HashCode - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1094810264 - Field 2358632257 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>HashCode</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff All Translation TLS - Field HashCode - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1094810264 - Field 742267326 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Ignore Issues field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff All Translation TLS - Field Ignore Issues - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1094810264 - Field 742267326 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ignore Issues</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff All Translation TLS - Field Ignore Issues - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1094810264 - Field 1175748518 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Issues field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff All Translation TLS - Field Issues - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1094810264 - Field 1175748518 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Issues</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff All Translation TLS - Field Issues - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1094810264 - Field 3348941625 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Key field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff All Translation TLS - Field Key - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1094810264 - Field 3348941625 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Key</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff All Translation TLS - Field Key - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1094810264 - Field 3320823955 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Line No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff All Translation TLS - Field Line No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1094810264 - Field 520578838 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>maxwidth</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff All Translation TLS - Field maxwidth - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1094810264 - Field 2457046978 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Node Developer field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff All Translation TLS - Field Node Developer - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1094810264 - Field 2457046978 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Node Developer</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff All Translation TLS - Field Node Developer - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1094810264 - Field 1164961823 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Note Xliff field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff All Translation TLS - Field Note Xliff - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1094810264 - Field 1164961823 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Note Xliff</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff All Translation TLS - Field Note Xliff - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1094810264 - Field 2588654952 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Origin field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff All Translation TLS - Field Origin - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1094810264 - Field 2588654952 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Origin</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff All Translation TLS - Field Origin - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1094810264 - Field 1966893977 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Property field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff All Translation TLS - Field Property - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1094810264 - Field 1966893977 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Property</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff All Translation TLS - Field Property - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1094810264 - Field 1748821245 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Property Sub Type field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff All Translation TLS - Field Property Sub Type - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1094810264 - Field 1748821245 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Property Sub Type</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff All Translation TLS - Field Property Sub Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1094810264 - Field 2847409975 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Source System Id</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff All Translation TLS - Field Source System Id - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1094810264 - Field 4011119344 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the trans-unit id field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff All Translation TLS - Field trans-unit id - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1094810264 - Field 4011119344 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>trans-unit id</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff All Translation TLS - Field trans-unit id - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 305208758 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Xliff Error Log</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Error Log TLS - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 305208758 - Field 2558383841 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Error No. field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Error Log TLS - Field Error No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 305208758 - Field 2558383841 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Error No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Error Log TLS - Field Error No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 305208758 - Field 1476062623 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Error Text field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Error Log TLS - Field Error Text - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 305208758 - Field 1476062623 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Error Text</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Error Log TLS - Field Error Text - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 305208758 - Field 1829115764 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Record Id field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Error Log TLS - Field Record Id - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 305208758 - Field 1829115764 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Record Id</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Error Log TLS - Field Record Id - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 305208758 - Field 2847409975 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Source System Id field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Error Log TLS - Field Source System Id - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 305208758 - Field 2847409975 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Source System Id</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Error Log TLS - Field Source System Id - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 876785578 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Xliff Ignore Error</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Ignore Error TLS - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 876785578 - Field 2358632257 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the HashCode field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Ignore Error TLS - Field HashCode - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 876785578 - Field 2358632257 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>HashCode</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Ignore Error TLS - Field HashCode - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 876785578 - Field 2588654952 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Origin field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Ignore Error TLS - Field Origin - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 876785578 - Field 2588654952 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Origin</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Ignore Error TLS - Field Origin - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 303104550 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Xliff Origin</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Origin TLS - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 303104550 - Field 2853697946 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Editable field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Origin TLS - Field Editable - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 303104550 - Field 2853697946 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Editable</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Origin TLS - Field Editable - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 303104550 - Field 2257319542 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Enabled for Export field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Origin TLS - Field Enabled for Export - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 303104550 - Field 2257319542 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Enabled for Export</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Origin TLS - Field Enabled for Export - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 303104550 - Field 2588654952 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Origin field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Origin TLS - Field Origin - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 303104550 - Field 2588654952 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Origin</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Origin TLS - Field Origin - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 303104550 - Field 4130293374 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Priority field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Origin TLS - Field Priority - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 303104550 - Field 4130293374 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Priority</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Origin TLS - Field Priority - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 303104550 - Field 98931425 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Process DEU field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Origin TLS - Field Process DEU - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 303104550 - Field 98931425 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Process DEU</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Origin TLS - Field Process DEU - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 303104550 - Field 2467874351 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Process ENU</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Origin TLS - Field Process ENU - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 303104550 - Field 563769463 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Process NLD</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Origin TLS - Field Process NLD - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 303104550 - Field 151229517 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Target File DEU field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Origin TLS - Field Target File DEU - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 303104550 - Field 151229517 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Target File DEU</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Origin TLS - Field Target File DEU - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 303104550 - Field 3913486827 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Target File ENU field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Origin TLS - Field Target File ENU - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 303104550 - Field 3913486827 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Target File ENU</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Origin TLS - Field Target File ENU - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 303104550 - Field 3901830371 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Target File NLD field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Origin TLS - Field Target File NLD - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 303104550 - Field 3901830371 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Target File NLD</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Origin TLS - Field Target File NLD - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1177799328 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Xliff Save Translation</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Save Translation TLS - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1177799328 - Field 291560382 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Caption DEU</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Save Translation TLS - Field Caption DEU - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1177799328 - Field 1111455660 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Caption ENU</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Save Translation TLS - Field Caption ENU - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1177799328 - Field 1056218804 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Caption NLD</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Save Translation TLS - Field Caption NLD - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1177799328 - Field 2358632257 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>HashCode</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Save Translation TLS - Field HashCode - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1177799328 - Field 2588654952 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Origin</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Save Translation TLS - Field Origin - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Xliff Unique Translations TLS</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 291560382 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Caption DEU field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Caption DEU - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 291560382 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Caption DEU</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Caption DEU - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 3793776157 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Caption DEU Modified field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Caption DEU Modified - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 3793776157 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Caption DEU Modified</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Caption DEU Modified - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 677769994 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Caption DEU Ok field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Caption DEU Ok - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 677769994 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Caption DEU Ok</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Caption DEU Ok - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 1111455660 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Caption ENU field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Caption ENU - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 1111455660 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Caption ENU</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Caption ENU - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 3404406491 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Caption ENU Modified field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Caption ENU Modified - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 3404406491 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Caption ENU Modified</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Caption ENU Modified - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 434882984 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Caption ENU Ok field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Caption ENU Ok - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 434882984 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Caption ENU Ok</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Caption ENU Ok - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 1056218804 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Caption NLD field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Caption NLD - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 1056218804 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Caption NLD</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Caption NLD - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 4133868707 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Caption NLD Modified field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Caption NLD Modified - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 4133868707 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Caption NLD Modified</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Caption NLD Modified - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 4159878768 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Caption NLD Ok field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Caption NLD Ok - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 4159878768 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Caption NLD Ok</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Caption NLD Ok - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 2696118493 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Double Caption field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Double Caption - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 2696118493 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Double Caption</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Double Caption - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 1874829179 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Equal Captions field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Equal Captions - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 1874829179 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Equal Captions</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Equal Captions - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 2358632257 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>HashCode</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field HashCode - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 742267326 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Ignore Issues field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Ignore Issues - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 742267326 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ignore Issues</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Ignore Issues - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 1175748518 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Issues field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Issues - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 1175748518 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Issues</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Issues - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 3348941625 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Key field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Key - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 3348941625 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Key</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Key - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 2588654952 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Origin field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Origin - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 2588654952 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Origin</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Origin - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 1962418217 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Prio Count field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Prio Count - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 1962418217 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Prio Count</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Prio Count - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 4130293374 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Priority field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Priority - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 4130293374 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Priority</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Priority - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 1916150462 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Skip in Export field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Skip in Export - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 1916150462 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Skip in Export</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Skip in Export - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1817246562 - Field 2847409975 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Source System Id</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Xliff Unique Translation TLS - Field Source System Id - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3795434796 - NamedType 2129420486" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translation #1##################### @2@@@@@@@@@@</source>
+          <note from="Developer" annotates="general" priority="2">%1=Progress, %2=Count</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Xliff All Translation Hlp TLS - NamedType ImportXliffLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3795434796 - Method 3144876363 - NamedType 3537771298" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Check Bluace Source @1@@@@@@@@@@</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Xliff All Translation Hlp TLS - Method CleanupBluaceSource - NamedType CheckBLCSourceTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3795434796 - Method 3144876363 - NamedType 1289614288" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cleaned Up</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Xliff All Translation Hlp TLS - Method CleanupBluaceSource - NamedType CleanupUpMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3795434796 - Method 3250071431 - NamedType 2225481779" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Check #2 Captions @1@@@@@@@@@@</source>
+          <note from="Developer" annotates="general" priority="2">%1=Count, %2=Count2</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Xliff All Translation Hlp TLS - Method ModifyCaptions - NamedType AddTranslationsTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3795434796 - Method 2655826346 - NamedType 729449840" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translation #1#################### @2@@@@@@@@@@</source>
+          <note from="Developer" annotates="general" priority="2">%1=Progress, %2=Count</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Xliff All Translation Hlp TLS - Method ProcessChanges - NamedType ProcessChangesLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2128296495 - Method 2462158014 - NamedType 3823572635" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Exporting Xliff File @1@@@@@@@@@@</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Xliff Export Xliff Meth. TLS - Method ExportToXLiff - NamedType ExportXLiffTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2639502384 - NamedType 2129420486" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translation #1##################### @2@@@@@@@@@@</source>
+          <note from="Developer" annotates="general" priority="2">%1=progress, %2=Count</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Xliff Import Xliff Meth. TLS - NamedType ImportXliffLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2639502384 - Method 4289051840 - NamedType 1553072491" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Deleting Xliff lines. One moment please.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Xliff Import Xliff Meth. TLS - Method DeleteLines - NamedType DeletingXliffTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2639502384 - Method 1916070178 - NamedType 2218288767" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The Xliff file for %1 has been imported already. Do you want to remove the old entries?</source>
+          <note from="Developer" annotates="general" priority="2">%1=Origin</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Xliff Import Xliff Meth. TLS - Method ImportFromXLiff - NamedType DeleteOriginTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2639502384 - Method 2221265558 - NamedType 3983763326" size-unit="char" translate="yes" xml:space="preserve">
+          <source>File is not valid: Name=%1</source>
+          <note from="Developer" annotates="general" priority="2">%1=Name</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Xliff Import Xliff Meth. TLS - Method OpenFile - NamedType InvalidFileErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 259894321 - Method 2851454604 - NamedType 750729523" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Exporting Bluace Source @1@@@@@@@@@@</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Xliff Import/Export Excel TLS - Method ExportToExcel - NamedType ExportProgressTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 259894321 - Method 3545432896 - NamedType 3695489510" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Importing Translations @1@@@@@@@@@@</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Xliff Import/Export Excel TLS - Method ImportFromExcel - NamedType ImportprogressLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 4128106760 - Method 2700546339 - NamedType 120403352" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Bluace Source already exists. Do you want to delete the existing lines?</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Xliff Origin Helper TLS - Method CheckAndDeleteSource - NamedType DeleteSourceTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 4128106760 - Method 2700546339 - NamedType 1564945931" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Deleting Bluace Source. One moment please.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Xliff Origin Helper TLS - Method CheckAndDeleteSource - NamedType DeletingLinesTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 4128106760 - Method 3686636299 - NamedType 3213777154" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The %1 is a source origin. Are you sure you want to delete it?</source>
+          <note from="Developer" annotates="general" priority="2">%1=Origin</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Xliff Origin Helper TLS - Method DeleteTranslations - NamedType DeleteSourceLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 4128106760 - Method 3686636299 - NamedType 3877487477" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Deleting %1. One moment please.</source>
+          <note from="Developer" annotates="general" priority="2">%1=Origin</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Xliff Origin Helper TLS - Method DeleteTranslations - NamedType DeletingLinesLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1174007659 - Method 2655826346 - NamedType 2923592746" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translation #1#################### @2@@@@@@@@@@</source>
+          <note from="Developer" annotates="general" priority="2">%1=Counter, %2=Total Counter</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Xliff Uniq. Trans. Helper TLS - Method ProcessChanges - NamedType ProcessChangesTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1900006608 - Method 4193432341 - NamedType 3103857291" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The value '%1' from path '%2' could not be converted to boolean.</source>
+          <note from="Developer" annotates="general" priority="2">%1=Value, %2=Xml Path</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit XML Buffer Helper TLS - Method GetValueAsBoolean - NamedType EvaluateToDateErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1900006608 - Method 261596005 - NamedType 3103857291" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The value '%1' from path '%2' could not be converted to date.</source>
+          <note from="Developer" annotates="general" priority="2">%1=Value, %2=Xml Path</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit XML Buffer Helper TLS - Method GetValueAsDate - NamedType EvaluateToDateErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1900006608 - Method 1448362376 - NamedType 236352514" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The value '%1' from path '%2' could not be converted to decimal.</source>
+          <note from="Developer" annotates="general" priority="2">%1=Value, %2=Xml Path</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit XML Buffer Helper TLS - Method GetValueAsDecimal - NamedType EvaluateToDecimalErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1900006608 - Method 1581194883 - NamedType 2806142677" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The value '%1' from path '%2' could not be converted to integer.</source>
+          <note from="Developer" annotates="general" priority="2">%1=Value, %2=Xml Path</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit XML Buffer Helper TLS - Method GetValueAsInteger - NamedType EvaluateToIntegerErr</note>
+        </trans-unit>
+        <trans-unit id="Page 3350168522 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open XML</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Open XML TLS - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3350168522 - Control 2145620180 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Data Type field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Open XML TLS - Control Data Type - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3350168522 - Control 814761759 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Depth field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Open XML TLS - Control Depth - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3350168522 - Control 883711285 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Entry No. field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Open XML TLS - Control Entry No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3350168522 - Control 751065732 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Import ID field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Open XML TLS - Control Import ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3350168522 - Control 2961552353 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the name of the imported record.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Open XML TLS - Control Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3350168522 - Control 204440125 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Namespace field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Open XML TLS - Control Namespace - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3350168522 - Control 1838266565 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Node Number field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Open XML TLS - Control Node Number - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3350168522 - Control 1068272785 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Parent Entry No. field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Open XML TLS - Control Parent Entry No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3350168522 - Control 2206733951 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Path field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Open XML TLS - Control Path - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3350168522 - Control 1878130204 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Type field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Open XML TLS - Control Type - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3350168522 - Control 1131619133 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the imported record.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Open XML TLS - Control Value - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3350168522 - Control 1461782092 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Value BLOB field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Open XML TLS - Control Value BLOB - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3350168522 - Control 1461782092 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>BLOB Value</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Open XML TLS - Control Value BLOB - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3350168522 - Action 1515352524 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Convert Value (Base64)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Open XML TLS - Action ConvertBase64 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3350168522 - Action 925954780 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open Stream</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Open XML TLS - Action OpenStream - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3350168522 - Action 3493304927 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open XML</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Open XML TLS - Action OpenXML - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3350168522 - Action 2737459868 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show Value</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Open XML TLS - Action ShowValue - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 927338228 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translate Text</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translate Text TLS - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 927338228 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Source</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translate Text TLS - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 927338228 - Control 2507797369 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Source Text</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translate Text TLS - Control SourceTextControl - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 927338228 - Control 2498918022 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translated</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translate Text TLS - Control Translated - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 927338228 - Control 8898979 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Destination Text</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translate Text TLS - Control DestinationText - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 927338228 - Action 1037665934 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Switch</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translate Text TLS - Action Switch - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 927338228 - Action 2943774966 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translate (EN-NL)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translate Text TLS - Action TranslateTextENNL - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 927338228 - Action 506254134 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translate (NL-EN)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translate Text TLS - Action TranslateTextNLEN - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4275853186 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Xliff All Unique Trans</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff All Unique Trans TLS - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 305208758 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Xliff Error Log</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Error Log TLS - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 305208758 - Action 2559600109 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ignore Errors</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Error Log TLS - Action IgnoreErrors - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 876785578 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Xliff Ignore Error</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Ignore Error TLS - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1641149323 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Xliff Origins</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Origins TLS - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1809797710 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>xliff test all</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page xliff test all - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3045964454 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Xliff Translation Part TLS</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Translation Part TLS - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3045964454 - Control 2653012956 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Transations</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Translation Part TLS - Control Translations - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3045964454 - Control 1772837863 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Xliff Data</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Translation Part TLS - Control XliffData - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2278565634 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Xliff Translations</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Translations TLS - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2278565634 - Action 1215086979 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import/Export</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Translations TLS - Action ImportExport - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2278565634 - Action 3324340231 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Export Bluace Source</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Translations TLS - Action ExportBluaceSource - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2278565634 - Action 629015235 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Export Xliff</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Translations TLS - Action ExportXliff - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2278565634 - Action 1595522200 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import Bluace Source</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Translations TLS - Action ImportBluaceSource - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2278565634 - Action 1147532894 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import Excel Source</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Translations TLS - Action ImportExcel - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2278565634 - Action 2874019468 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import Xliff</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Translations TLS - Action ImportXliff - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2278565634 - Action 3796592595 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reload</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Translations TLS - Action Reload - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2278565634 - Action 1514883969 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Setup</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Translations TLS - Action Setup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2278565634 - Action 3144876363 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cleanup Bluace Source</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Translations TLS - Action CleanupBluaceSource - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2278565634 - Action 1816272160 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delete Xliff</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Translations TLS - Action DeleteXliff - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2278565634 - Action 4014489443 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>XLiff Origin</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Translations TLS - Action XLiffOrigin - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2278565634 - Action 590768190 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translate</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Translations TLS - Action TranslateGroupTLS - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2278565634 - Action 1684661250 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Copy Unique Values</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Translations TLS - Action CopyUniqueValues - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2278565634 - Action 3259802892 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show Unique Values</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Translations TLS - Action ShowUniqueValues - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2278565634 - Action 1026184415 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translate</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Translations TLS - Action TranslateTLS - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2278565634 - Action 4137353997 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Validation</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Translations TLS - Action Validation - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2278565634 - Action 3993650900 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show Errors</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Translations TLS - Action ShowErrors - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2278565634 - Action 2889638327 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show Ignored Issues</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Translations TLS - Action ShowIgnoredIssues - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2278565634 - Action 1831001291 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show Issues</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Translations TLS - Action ShowIssues - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2278565634 - Action 2496205509 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Validate Captions</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Translations TLS - Action ValidateCaptions - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2278565634 - Action 569988560 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import/Export</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Translations TLS - Action ImportExport_Promoted - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2278565634 - Action 3478901990 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Setup</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Translations TLS - Action Setup_Promoted - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2278565634 - Action 560192290 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translations</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Translations TLS - Action Translation_Promoted - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2278565634 - Action 2899603242 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Validation</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Translations TLS - Action Validation_Promoted - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1439112055 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Xliff Unique Trans. Sub TLS</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Unique Trans. Sub TLS - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1439112055 - Action 2229900131 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Copy Key to ENU</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Unique Trans. Sub TLS - Action ActionCopyKeytoENU - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1439112055 - Action 3129439174 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Add to BLC Source</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Unique Trans. Sub TLS - Action AddtoBLCSource - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1439112055 - Action 2360693889 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Add to BLC Source And ENU</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Unique Trans. Sub TLS - Action AddtoBLCSourceAndENU - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1439112055 - Action 4242543185 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Copy DEU to Source</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Unique Trans. Sub TLS - Action CopyDEUtoSource - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1439112055 - Action 2477294019 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delete</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Unique Trans. Sub TLS - Action Delete - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1439112055 - Action 2403924968 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delete Source</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Unique Trans. Sub TLS - Action DeleteSource - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1439112055 - Action 2777732513 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>DEU</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Unique Trans. Sub TLS - Action ShowDEU - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1439112055 - Action 691037493 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Tooltip NLD</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Unique Trans. Sub TLS - Action TooltipNLD - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1855462247 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Xliff Unique Translations</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Unique Translations TLS - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1855462247 - Control 1439112055 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translations</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Unique Translations TLS - Control Xliff Unique Trans. Sub TLS - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1855462247 - Action 3920239051 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>All Translations</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Unique Translations TLS - Action AllTranslations - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1855462247 - Action 1417232546 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Check</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Unique Translations TLS - Action Check - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1855462247 - Action 2886281595 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show All Captions</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Unique Translations TLS - Action ActionShowAllCaptions - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1855462247 - Action 2115122601 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Same Caption</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Unique Translations TLS - Action SameCaptions - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1855462247 - Action 227625973 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Same Caption (DEU)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Unique Translations TLS - Action SameCaptionsDEU - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1855462247 - Action 1194523922 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show Missing DEU Captions</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Unique Translations TLS - Action ShowMissingDEUCaptions - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1855462247 - Action 474119552 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show Missing ENU Captions</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Unique Translations TLS - Action ShowMissingENUCaptions - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1855462247 - Action 2896995128 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show Missing NLD Captions</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Unique Translations TLS - Action ShowMissingNLDCaptions - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1855462247 - Action 2675496269 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Processing</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Unique Translations TLS - Action Process - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1855462247 - Action 629015235 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Export Xliff</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Unique Translations TLS - Action ExportXliff - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1855462247 - Action 2655826346 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Process Changes</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Unique Translations TLS - Action ProcessChanges - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1855462247 - Action 3796592595 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reload</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Unique Translations TLS - Action Reload - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1855462247 - Action 3299685760 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Update Captions</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Unique Translations TLS - Action UpdateCaptions - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1855462247 - Action 2973329650 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Tasks</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Unique Translations TLS - Action Tasks - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1855462247 - Action 1692444235 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Add to Source</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Unique Translations TLS - Action ActionName - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1855462247 - Action 3657829122 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Validate</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Unique Translations TLS - Action Validate - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1855462247 - Action 3993650900 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show Errors</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Unique Translations TLS - Action ShowErrors - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1855462247 - Action 1831001291 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show Issues</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Unique Translations TLS - Action ShowIssues - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1855462247 - Action 1985424210 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Validate</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Unique Translations TLS - Action ValidateValues - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1855462247 - Action 1232635949 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Check</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Xliff Unique Translations TLS - Action Check_Promoted - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 26688415 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Export Excel</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Export Excel Source TLS - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 26688415 - Control 2346885236 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Options</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Export Excel Source TLS - Control Options - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 26688415 - Control 1018399979 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Filename</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Export Excel Source TLS - Control ExcelFileNameControl - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 26688415 - Control 1829280678 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Filename</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Export Excel Source TLS - Control SourceControl - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 26688415 - Control 1829280678 - Property 62802879" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Microsoft,Bluace</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Export Excel Source TLS - Control SourceControl - Property OptionCaption</note>
+        </trans-unit>
+        <trans-unit id="Report 4098338696 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import Excel Source</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Import Excel Source TLS - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 4098338696 - Method 2736589801 - NamedType 1500602615" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Excel file imported.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Import Excel Source TLS - Method OnPostReport - NamedType ImportCompleteMsg</note>
+        </trans-unit>
+        <trans-unit id="Report 4098338696 - Control 2346885236 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Options</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Import Excel Source TLS - Control Options - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 4098338696 - Control 1018399979 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Filename</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Import Excel Source TLS - Control ExcelFileNameControl - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3233183908 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Xliff Copy Unique</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Xliff Copy Unique TLS - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1876296670 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Xliff Delete Lines</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Xliff Delete Lines TLS - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1876296670 - Method 1544076788 - NamedType 1217496876" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Select an Origin to be deleted.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Xliff Delete Lines TLS - Method OnPreReport - NamedType NoOriginErr</note>
+        </trans-unit>
+        <trans-unit id="Report 1876296670 - Control 2346885236 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Options</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Xliff Delete Lines TLS - Control Options - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1876296670 - Control 936380237 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Origin</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Xliff Delete Lines TLS - Control OriginControl - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 2754881248 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Xliff Export To TLS</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Xliff Export To Xliff TLS - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 2754881248 - Method 3857071818 - NamedType 1805307793" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Xliff Translationfile (*.xlf)|*.xlf</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Xliff Export To Xliff TLS - Method SelectFile - NamedType AppFileFilterTxt</note>
+        </trans-unit>
+        <trans-unit id="Report 2754881248 - Control 198641044 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Options</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Xliff Export To Xliff TLS - Control options - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 2754881248 - Control 3580367850 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Filename</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Xliff Export To Xliff TLS - Control FileNameControl - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 2754881248 - Control 2625262623 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Language</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Xliff Export To Xliff TLS - Control LanguageControl - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 2754881248 - Control 936380237 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Origin</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Xliff Export To Xliff TLS - Control OriginControl - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3499120684 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Xliff Import Xliff From</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Xliff Import Xliff From TLS - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3499120684 - Method 3857071818 - NamedType 1805307793" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Xliff Translationfile (*.xlf)|*.xlf</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Xliff Import Xliff From TLS - Method SelectFile - NamedType AppFileFilterTxt</note>
+        </trans-unit>
+        <trans-unit id="Report 3499120684 - Control 2346885236 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Options</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Xliff Import Xliff From TLS - Control Options - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3499120684 - Control 3580367850 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Filename</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Xliff Import Xliff From TLS - Control FileNameControl - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3826479368 - EnumValue 1289057280 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>DEU</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Xliff Language TLS - EnumValue DEU - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3826479368 - EnumValue 385431714 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ENU</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Xliff Language TLS - EnumValue ENU - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3826479368 - EnumValue 2289536602 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>NLD</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Xliff Language TLS - EnumValue NLD - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PermissionSet 675374118 - Property 2879900210" maxwidth="30" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Bluace Translations</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PermissionSet TRANS - Property Caption</note>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>
